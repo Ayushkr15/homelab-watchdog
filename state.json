@@ -1,1 +1,1 @@
-{"state": "POWER_OUT", "detail": "Homelab and tunnel unreachable \u2014 likely power cut or network down", "at": "2026-12-17T10:20:36Z"}
+{"state": "HEALTHD_DOWN", "detail": "health.mymaker.in unreachable but mymaker.in is up \u2014 healthd container or tunnel route broken", "at": "2026-12-17T16:43:29Z"}
